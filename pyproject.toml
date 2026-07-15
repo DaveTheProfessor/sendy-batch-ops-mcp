@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sendy-batch-ops-mcp"
+version = "0.1.0"
+description = "Browser-independent, verification-first MCP server for Sendy batch campaigns"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "David Higham" }]
+dependencies = [
+  "mcp>=1.0",
+  "requests>=2.31",
+]
+keywords = ["sendy", "mcp", "email-marketing", "automation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+sendy-batch-ops-mcp = "server:main"
+
+[project.urls]
+Homepage = "https://github.com/DaveTheProfessor/sendy-batch-ops-mcp"
+Issues = "https://github.com/DaveTheProfessor/sendy-batch-ops-mcp/issues"
+
+[tool.setuptools]
+py-modules = ["server"]
