@@ -5,7 +5,7 @@ scheduling batch campaigns in [Sendy](https://sendy.co/).
 
 It uses Sendy's public API wherever possible and a programmatic authenticated
 HTTP session for operations Sendy does not expose through the public API. It
-does not use Playwright, Selenium, browser cookies, or CDP.
+does not require Playwright, Selenium, browser-derived cookies, or CDP.
 
 ## Why this exists
 
