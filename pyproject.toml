@@ -9,10 +9,11 @@ description = "Browser-independent, verification-first MCP server for Sendy batc
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "David Higham" }]
+authors = [{ name = "Project maintainers" }]
 dependencies = [
   "mcp>=1.0",
   "requests>=2.31",
+  "tzdata>=2025.2",
 ]
 keywords = ["sendy", "mcp", "email-marketing", "automation"]
 classifiers = [
@@ -25,10 +26,6 @@ classifiers = [
 
 [project.scripts]
 sendy-batch-ops-mcp = "server:main"
-
-[project.urls]
-Homepage = "https://github.com/DaveTheProfessor/sendy-batch-ops-mcp"
-Issues = "https://github.com/DaveTheProfessor/sendy-batch-ops-mcp/issues"
 
 [tool.setuptools]
 py-modules = ["server"]

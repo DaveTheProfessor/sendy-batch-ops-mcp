@@ -1,2 +1,3 @@
 mcp
 requests>=2.31
+tzdata>=2025.2
